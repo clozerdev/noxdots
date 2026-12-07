@@ -91,6 +91,7 @@ hl.bind(mod .. " + SHIFT + P", hl.dsp.exec_cmd("noctalia msg screenshot-fullscre
 -- Wallpaper and themes
 hl.bind(mod .. " + T", hl.dsp.exec_cmd("noctalia msg panel-toggle wallpaper"))
 
+-- Session
 hl.bind(mod .. " + P", hl.dsp.exec_cmd(ipc .. "panel-toggle session"))
 hl.bind(mod .. " + CTRL + L", hl.dsp.exec_cmd(ipc .. "session lock"))
 hl.bind(mod .. " + SHIFT + E", hl.dsp.exit())
