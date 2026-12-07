@@ -1,0 +1,52 @@
+# Desktop
+hyprland
+hyprland-guiutils
+noctalia
+
+# Desktop portals
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+xdg-user-dirs
+
+# Multimedia
+pipewire
+pipewire-pulseaudio
+wireplumber
+pavucontrol
+
+# Credentials
+gnome-keyring
+gnome-keyring-pam
+
+# Terminal
+kitty
+fish
+starship
+tmux
+
+# File manager
+thunar
+gvfs
+
+# Utilities
+git
+chezmoi
+bat
+lsd
+btop
+fd
+ripgrep
+tree
+wl-clipboard
+libnotify-tools
+7zip
+
+# Appearance
+breeze6-cursors
+papirus-icon-theme
+nwg-look
+google-noto-coloremoji-fonts
+
+# Updates
+topgrade

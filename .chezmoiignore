@@ -1,6 +1,20 @@
 # Generated configuration
 .config/fish/conf.d/rustup.fish
 
+# Repository infrastructure
+packages
+packages/**
+scripts
+scripts/**
+docs
+docs/**
+assets
+assets/**
+
+# Fonts
+.local/share/fonts
+.local/share/fonts/**
+
 # Credentials
 .local/share/keyrings
 .ssh
