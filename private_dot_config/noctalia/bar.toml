@@ -1,0 +1,80 @@
+[bar]
+order = ["default"]
+
+[bar.default]
+enabled = true
+position = "top"
+layer = "top"
+
+# Geometry
+thickness = 32
+margin_edge = 0
+margin_ends = 0
+margin_opposite_edge = 0
+padding = 14
+
+radius = 0
+radius_top_left = 0
+radius_top_right = 0
+radius_bottom_left = 10
+radius_bottom_right = 10
+
+# Appearance
+background_opacity = 1.0
+compositor_blur = true
+shadow = false
+border_width = 0.0
+concave_edge_corners = true
+contact_shadow = false
+panel_overlap = 1
+
+# Behavior
+auto_hide = false
+smart_auto_hide = false
+reserve_space = true
+hover_highlight = false
+show_tooltip = false
+
+# Typography
+font_family = "Bricolage Grotesque"
+font_weight = 500
+font_scale = 1.0
+scale = 1.0
+
+# Widgets
+widget_spacing = 10
+capsule = false
+capsule_radius = 6
+capsule_padding = 4
+capsule_thickness = 0.80
+
+# Left
+start = [
+    "launcher",
+    "workspaces",
+]
+
+# Center
+center = [
+    "clock",
+]
+
+# Right
+end = [
+    # Connectivity
+    "network",
+    "volume",
+    "separator",
+
+    # Hardware
+    "brightness",
+    "battery",
+    "caffeine",
+    "separator",
+
+    # System
+    "updates",
+    "tray",
+    "separator",
+    "session",
+]

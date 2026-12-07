@@ -1,0 +1,117 @@
+# Launcher
+[widget.launcher]
+color = "primary"
+
+# Workspaces
+[widget.workspaces]
+style = "focus_hint"
+
+# Content
+label_source = "id"
+show_labels = true
+show_icons = false
+hide_when_empty = false
+
+# Dimensions
+scale = 1.4
+font_scale = 0.85
+font_weight = 500
+
+pill_scale = 1.0
+active_pill_size = 2.4
+inactive_pill_size = 2.0
+capsule_radius = 5.0
+
+# Colors
+focused_color = "primary"
+occupied_color = "outline_variant"
+empty_color = "surface_container"
+urgent_color = "error"
+
+change_color_on_hover = false
+
+# Monitors
+monitors = []
+focused_output_only = false
+
+# Active window
+[widget.active_window]
+display = "icon_and_text"
+
+color = "on_surface_variant"
+colorize_icons = false
+
+min_length = 40
+max_length = 180
+icon_size = 14
+
+title_scroll = "none"
+show_empty_label = false
+
+# Clock
+[widget.clock]
+format = "{:%a %d %b · %H:%M}"
+tooltip_format = "{:%A, %d %B %Y}"
+color = "primary"
+
+# System tray
+[widget.tray]
+colorize_icons = false
+scale = 1.0
+capsule_padding = 2
+capsule_radius = 4
+match_adjacent_spacing = false
+drawer = false
+
+# Network
+[widget.network]
+icon_color = "secondary"
+show_label = false
+
+# Volume
+[widget.volume]
+device = "output"
+icon_color = "secondary"
+
+# Brightness
+[widget.brightness]
+icon_color = "tertiary"
+
+# Battery
+[widget.battery]
+device = "auto"
+display_mode = "glyph"
+show_label = true
+label_content = "percent"
+color = "primary"
+warning_color = "error"
+
+# Control center
+[widget.control-center]
+color = "secondary"
+
+# Session
+[widget.session]
+color = "on_surface"
+
+# System updates
+[widget.updates]
+type = "nightwatch75/topgrade-wrapper:topgrade-wrapper"
+glyph = "package"
+show_count = true
+
+# Separators
+[widget.separator]
+type = "text"
+text = "│"
+color = "outline_variant"
+
+font_scale = 1.0
+font_weight = 400
+
+capsule = false
+interactive = false
+show_tooltip = false
+
+[widget.caffeine]
+capsule = false

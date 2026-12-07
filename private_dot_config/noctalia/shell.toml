@@ -1,0 +1,137 @@
+[shell]
+font_family = "Bricolage Grotesque"
+corner_radius_scale = 1.0
+
+[shell.session]
+grid = false
+show_shortcuts = false
+
+[[shell.session.actions]]
+action = "lock"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "1"
+variant = "default"
+
+[[shell.session.actions]]
+action = "logout"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "2"
+variant = "default"
+
+[[shell.session.actions]]
+action = "lock_and_suspend"
+countdown_seconds = 0.0
+enabled = false
+shortcut = "3"
+variant = "default"
+
+[[shell.session.actions]]
+action = "reboot"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "4"
+variant = "default"
+
+[[shell.session.actions]]
+action = "shutdown"
+countdown_seconds = 0.0
+enabled = true
+shortcut = "5"
+variant = "destructive"
+
+[shell.animation]
+enabled = true
+speed = 0.8
+
+[shell.panel]
+transparency_mode = "soft"
+shadow = true
+
+# Launcher
+launcher_placement = "attached"
+launcher_position = "auto"
+open_near_click_launcher = true
+
+# Clipboard
+clipboard_placement = "attached"
+clipboard_position = "top_left"
+open_near_click_clipboard = true
+
+# Control center
+control_center_placement = "attached"
+control_center_position = "top_right"
+open_near_click_control_center = true
+
+# Wallpaper
+wallpaper_placement = "attached"
+wallpaper_position = "auto"
+open_near_click_wallpaper = true
+
+# Session
+session_placement = "attached"
+session_position = "top_right"
+open_near_click_session = true
+
+# Authentication
+polkit_placement = "floating"
+polkit_position = "center"
+
+[shell.screenshot]
+save_to_file = true
+copy_to_clipboard = true
+
+directory = "~/Pictures/Screenshots"
+filename_pattern = "%Y-%m-%d_%H-%M-%S"
+append_mode_suffix = true
+format = "png"
+
+freeze_screen = true
+confirm_region = false
+remember_last_region = false
+show_cursor = false
+
+region_border_width = 2.0
+region_dim_opacity = 0.65
+show_region_dimensions = true
+
+annotate = false
+
+# Disable the dock
+[dock]
+enabled = false
+
+# Battery
+[battery]
+warning_threshold = 25
+
+# Weather
+[weather]
+enabled = false
+
+# Launcher
+[shell.launcher]
+categories = false
+compact = true
+layout = "simple"
+track_usage = false
+
+# Control center
+[control_center.calendar]
+show_events_card = false
+
+[control_center.media]
+show_visualizer = false
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+[desktop_widgets.grid]
+cell_size = 8
+major_interval = 4
+visible = true
+
+[desktop_widgets.widget]

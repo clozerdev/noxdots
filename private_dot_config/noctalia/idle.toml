@@ -1,0 +1,27 @@
+[idle]
+behavior_order = [
+    "lock",
+    "screen-off",
+    "suspend",
+]
+
+pre_action_fade_seconds = 2.0
+
+# Lock
+[idle.behavior.lock]
+enabled = true
+action = "lock"
+timeout = 300
+
+# Monitor power
+[idle.behavior.screen-off]
+enabled = true
+action = "screen_off"
+timeout = 600
+locked_timeout = 60
+
+# Suspend
+[idle.behavior.suspend]
+enabled = false
+action = "lock_and_suspend"
+timeout = 1800

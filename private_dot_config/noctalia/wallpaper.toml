@@ -1,0 +1,39 @@
+[wallpaper]
+enabled = true
+
+# Directory
+directory = "~/.config/wallpapers"
+per_monitor_directories = false
+
+# Appearance
+fill_mode = "crop"
+fill_color = "surface"
+
+# Transitions
+transition = ["fade", "wipe", "disc"]
+transition_duration = 1200
+edge_smoothness = 0.3
+
+transition_on_startup = true
+sync_transitions = true
+
+# Automatic rotation
+[wallpaper.automation]
+enabled = false
+interval_seconds = 1800
+order = "random"
+recursive = true
+pause_on_fullscreen = true
+
+# Selected wallpaper
+[wallpaper.default]
+path = "~/.config/wallpapers/dreamwave.jpg"
+
+[wallpaper.last]
+path = "~/.config/wallpapers/dreamwave.jpg"
+
+[wallpaper.monitors.DP-1]
+path = "~/.config/wallpapers/dreamwave.jpg"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "~/.config/wallpapers/dreamwave.jpg"

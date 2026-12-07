@@ -1,0 +1,27 @@
+[plugins]
+enabled = [
+    "nightwatch75/topgrade-wrapper",
+]
+
+auto_update = "all"
+
+
+[plugin_settings."nightwatch75/topgrade-wrapper"]
+# Updates
+auto_check_hours = 1
+exclude_mode = "config"
+
+# Notifications
+notify_on_updates = true
+sound_on_updates = false
+
+# Appearance
+show_versions = true
+
+# Terminal
+terminal = "kitty"
+keep_terminal_open = true
+
+# Security
+assume_yes = false
+sudo_loop = false

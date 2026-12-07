@@ -1,0 +1,22 @@
+[theme]
+mode = "dark"
+shell_mode = "follow"
+
+source = "community"
+builtin = "Noctalia"
+community_palette = "Tokyo Night Storm"
+wallpaper_scheme = "m3-content"
+
+pure_black_dark = false
+sync_color_scheme = true
+
+
+[theme.templates]
+enable_builtin_templates = true
+
+builtin_ids = [
+    "hyprland",
+    "kitty",
+]
+
+enable_community_templates = false
