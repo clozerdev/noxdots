@@ -1,0 +1,21 @@
+# Generated configuration
+.config/fish/conf.d/rustup.fish
+
+# Credentials
+.local/share/keyrings
+.ssh
+.gnupg
+
+# Runtime data
+.cache
+.local/state
+
+# Development tools
+.cargo
+.rustup
+
+# Repository files
+README.md
+LICENSE
+assets
+docs

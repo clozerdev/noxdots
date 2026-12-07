@@ -1,0 +1,9 @@
+[misc]
+only = ["system", "flatpak"]
+
+assume_yes = false
+no_self_update = true
+cleanup = false
+
+[linux]
+suse_dup = true
