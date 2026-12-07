@@ -1,0 +1,23 @@
+hl.config({
+	decoration = {
+		rounding = 10,
+		rounding_power = 2.0,
+
+		active_opacity = 1.0,
+		inactive_opacity = 1.0,
+		fullscreen_opacity = 1.0,
+
+		shadow = {
+			enabled = true,
+			range = 18,
+			render_power = 3,
+			color = "rgba(080d0f99)",
+		},
+
+		blur = {
+			enabled = true,
+			size = 6,
+			passes = 2,
+		},
+	},
+})
