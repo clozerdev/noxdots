@@ -1,0 +1,7 @@
+[".config/nvim"]
+    type = "git-repo"
+    url = "git@github.com:clozerdev/nvim.git"
+    refreshPeriod = "0s"
+
+[".config/nvim".pull]
+    args = ["--ff-only"]
